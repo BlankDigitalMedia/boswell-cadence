@@ -3,23 +3,17 @@ import { Badge } from "@/components/ui/badge";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Separator } from "@/components/ui/separator";
 import { Info, Shield, ArrowUpDown, AlertTriangle } from "lucide-react";
+import PageHeader from "@/components/PageHeader";
 import CommentSectionIndicator from "@/components/comments/CommentSectionIndicator";
 
 export default function ProgramsPage() {
   return (
     <>
-      {/* Header */}
-      <section className="border-b border-border py-12 md:py-16">
-        <div className="mx-auto max-w-4xl px-4">
-          <h1 className="text-3xl md:text-4xl font-bold mb-3">
-            Sales Programs
-          </h1>
-          <p className="text-lg text-muted-foreground max-w-2xl">
-            Key value propositions and programs that differentiate Sam Boswell. These should be woven
-            into every customer interaction.
-          </p>
-        </div>
-      </section>
+      <PageHeader
+        title="Sales Programs"
+        description="Key value propositions and programs that differentiate Sam Boswell. These should be woven into every customer interaction."
+        accent="gold"
+      />
 
       <section className="py-12 md:py-16">
         <div className="mx-auto max-w-4xl px-4 space-y-8">

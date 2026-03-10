@@ -2,19 +2,19 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Separator } from "@/components/ui/separator";
 import { Clock, Moon, TrendingUp, AlertTriangle, UserCheck } from "lucide-react";
+import PageHeader from "@/components/PageHeader";
 import CommentSectionIndicator from "@/components/comments/CommentSectionIndicator";
 
 export default function RoutingPage() {
   return (
-    <section className="py-12 md:py-16">
-      <div className="mx-auto max-w-4xl px-4">
-        <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-3">
-          Response SLA &amp; Lead Routing
-        </h1>
-        <p className="text-muted-foreground mb-8 max-w-2xl">
-          How leads are assigned, response time expectations, and what happens when
-          nobody responds.
-        </p>
+    <>
+      <PageHeader
+        title="SLA & Lead Routing"
+        description="How leads are assigned, response time expectations, and what happens when nobody responds."
+        accent="blue"
+      />
+    <section className="py-12 md:py-16 bg-white">
+      <div className="mx-auto max-w-5xl px-6">
 
         <div className="space-y-6">
           {/* Response SLA */}
@@ -170,5 +170,6 @@ export default function RoutingPage() {
         </div>
       </div>
     </section>
+    </>
   );
 }
