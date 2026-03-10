@@ -51,7 +51,7 @@ export default function RootLayout({
                   Prepared by <span className="text-white/70 font-semibold">NE<span className="text-brand-red">X</span>T Consulting</span> for Sam Boswell Automotive Group
                 </p>
                 <p className="mt-1 text-white/30">
-                  GONEXTCONSULTING.COM — Lead Management Playbook — March 2026
+                  NEXTCONSULTING.DEV — Lead Management Playbook — March 2026
                 </p>
               </div>
             </footer>
