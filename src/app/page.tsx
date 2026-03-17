@@ -1,5 +1,20 @@
 import Link from "next/link";
-import { ArrowRight, Phone, Globe, MapPin, Tag, Mail, Wrench, Star, GraduationCap, BookOpen, Handshake } from "lucide-react";
+import {
+  ArrowRight,
+  Phone,
+  Globe,
+  MapPin,
+  Tag,
+  Mail,
+  Wrench,
+  Star,
+  GraduationCap,
+  BookOpen,
+  Handshake,
+  ShieldCheck,
+  Eye,
+  BriefcaseBusiness,
+} from "lucide-react";
 import CommentSectionIndicator from "@/components/comments/CommentSectionIndicator";
 
 const playbookSections = [
@@ -69,17 +84,38 @@ const playbookSections = [
   {
     href: "/commitment",
     title: "Leadership Commitment",
-    desc: "Strategic alignment sign-off — Value at Stake and GM acknowledgment.",
+    desc: "Strategic alignment sign-off — Value at Stake and General Manager acknowledgment.",
     icon: Handshake,
     num: "10",
+  },
+  {
+    href: "/alignment",
+    title: "General Manager Alignment Charter",
+    desc: "Formal FMX ownership charter with initiative acceptance and dual signatures.",
+    icon: ShieldCheck,
+    num: "11",
+  },
+  {
+    href: "/visibility",
+    title: "Mandates & Visibility",
+    desc: "Directive tracking, daily visibility reporting, weekly pulse review, and 90-day scorecard.",
+    icon: Eye,
+    num: "12",
+  },
+  {
+    href: "/compliance",
+    title: "Compliance & Escalation",
+    desc: "Say/Do tracking, FMX scoring, resistance logging, and DP escalation brief.",
+    icon: BriefcaseBusiness,
+    num: "13",
   },
 ];
 
 const stats = [
-  { value: "17+", label: "Touches in 7 Days" },
-  { value: "3×3", label: "Day 1–2 Cadence" },
-  { value: "10K", label: "Newsletter Sends/Mo" },
-  { value: "0", label: "Touches After Response" },
+  { value: "5 Min", label: "Speed-to-Lead SLA" },
+  { value: "7 Day", label: "Follow-Up Cadence" },
+  { value: "Weekly", label: "Alignment Pulse" },
+  { value: "90 Day", label: "Compliance Scorecard" },
 ];
 
 export default function Home() {
@@ -110,15 +146,18 @@ export default function Home() {
                 className="text-5xl md:text-7xl font-extrabold uppercase leading-[0.9] tracking-tight text-white mb-6"
                 style={{ fontFamily: "var(--font-display)" }}
               >
-                Lead<br />
-                <span className="text-brand-red">Management</span><br />
+                The<br />
+                <span className="text-brand-red">
+                  NE<span className="text-white">X</span>T Consulting
+                </span>
+                <br />
                 Playbook
               </h1>
               <p className="text-client-gold font-semibold text-lg md:text-xl tracking-wide uppercase mb-2">
                 Sam Boswell Automotive Group
               </p>
               <p className="text-white/50 text-base max-w-md">
-                The complete system for lead follow-up, routing, nurture, and conversion.
+                Sales performance, leadership accountability, and floor execution in one operating manual.
               </p>
             </div>
 

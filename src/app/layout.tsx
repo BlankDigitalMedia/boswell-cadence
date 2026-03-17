@@ -30,8 +30,9 @@ const barlowCondensed = Barlow_Condensed({
 });
 
 export const metadata: Metadata = {
-  title: "Next Consulting | Sam Boswell Lead Management Playbook",
-  description: "Lead management playbook prepared by Next Consulting for Sam Boswell Automotive Group",
+  title: "The Next Consulting Playbook | Sam Boswell Automotive Group",
+  description:
+    "Sales performance, leadership accountability, and floor execution system for Sam Boswell Automotive Group.",
 };
 
 export default function RootLayout({
@@ -63,7 +64,7 @@ export default function RootLayout({
                     <span className="text-client-gold text-sm font-semibold">Sam Boswell Automotive Group</span>
                   </div>
                   <p className="text-white/25 text-xs tracking-wide">
-                    Lead Management Playbook — March 2026
+                    The Next Consulting Playbook — March 2026
                   </p>
                 </div>
               </div>

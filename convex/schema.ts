@@ -29,4 +29,27 @@ export default defineSchema({
     signedDate: v.string(),
     signedAt: v.string(),
   }).index("by_name", ["name"]),
+
+  fmxCharters: defineTable({
+    dealershipName: v.string(),
+    agreementDate: v.string(),
+    dealerPrincipalName: v.string(),
+    generalManagerName: v.string(),
+    consultantName: v.string(),
+    engagementStartDate: v.string(),
+    initiatives: v.array(
+      v.object({
+        id: v.string(),
+        title: v.string(),
+        targetDate: v.string(),
+        accepted: v.boolean(),
+        notes: v.optional(v.string()),
+      }),
+    ),
+    dpSignedName: v.string(),
+    dpSignedDate: v.string(),
+    gmSignedName: v.string(),
+    gmSignedDate: v.string(),
+    signedAt: v.string(),
+  }),
 });

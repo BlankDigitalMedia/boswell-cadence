@@ -10,6 +10,7 @@
 
 import type * as comments from "../comments.js";
 import type * as commitments from "../commitments.js";
+import type * as fmxCharters from "../fmxCharters.js";
 
 import type {
   ApiFromModules,
@@ -20,6 +21,7 @@ import type {
 declare const fullApi: ApiFromModules<{
   comments: typeof comments;
   commitments: typeof commitments;
+  fmxCharters: typeof fmxCharters;
 }>;
 
 /**
