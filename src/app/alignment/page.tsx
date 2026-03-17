@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { Component, type ReactNode, useState } from "react";
 import { useMutation, useQuery } from "convex/react";
 import { api } from "../../../convex/_generated/api";
 import type { Id } from "../../../convex/_generated/dataModel";
@@ -42,13 +42,23 @@ export default function AlignmentPage() {
   const convexAvailable = useConvexAvailable();
 
   if (!convexAvailable) {
-    return <AlignmentPageStatic />;
+    return <AlignmentPageStatic showConvexMessage />;
   }
 
-  return <AlignmentPageInteractive />;
+  return (
+    <FmxCharterErrorBoundary fallback={<AlignmentPageStatic showDeployMessage />}>
+      <AlignmentPageInteractive />
+    </FmxCharterErrorBoundary>
+  );
 }
 
-function AlignmentPageStatic() {
+function AlignmentPageStatic({
+  showConvexMessage = false,
+  showDeployMessage = false,
+}: {
+  showConvexMessage?: boolean;
+  showDeployMessage?: boolean;
+}) {
   return (
     <>
       <PageHeader
@@ -59,14 +69,27 @@ function AlignmentPageStatic() {
 
       <section className="bg-white py-12 md:py-16">
         <div className="mx-auto max-w-5xl space-y-8 px-6">
-          <Alert className="border-brand-red">
-            <AlertTriangle className="h-4 w-4" />
-            <AlertTitle>Saved sign-offs unavailable</AlertTitle>
-            <AlertDescription>
-              Connect Convex to enable stored FMX charter signatures. The reference
-              content below still renders without the backend.
-            </AlertDescription>
-          </Alert>
+          {showConvexMessage && (
+            <Alert className="border-brand-red">
+              <AlertTriangle className="h-4 w-4" />
+              <AlertTitle>Saved sign-offs unavailable</AlertTitle>
+              <AlertDescription>
+                Connect Convex to enable stored FMX charter signatures. The reference
+                content below still renders without the backend.
+              </AlertDescription>
+            </Alert>
+          )}
+          {showDeployMessage && (
+            <Alert className="border-brand-red">
+              <AlertTriangle className="h-4 w-4" />
+              <AlertTitle>FMX charter backend not deployed yet</AlertTitle>
+              <AlertDescription>
+                This environment does not have the public `fmxCharters` Convex functions
+                yet. Run `npx convex dev` or `npx convex deploy`, then reload to enable
+                saved FMX charters. The reference content below remains available.
+              </AlertDescription>
+            </Alert>
+          )}
           <AlignmentReferenceContent />
         </div>
       </section>
@@ -249,4 +272,26 @@ function AlignmentReferenceContent() {
       </div>
     </>
   );
+}
+
+class FmxCharterErrorBoundary extends Component<
+  { children: ReactNode; fallback: ReactNode },
+  { hasError: boolean }
+> {
+  constructor(props: { children: ReactNode; fallback: ReactNode }) {
+    super(props);
+    this.state = { hasError: false };
+  }
+
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+
+  render() {
+    if (this.state.hasError) {
+      return this.props.fallback;
+    }
+
+    return this.props.children;
+  }
 }
