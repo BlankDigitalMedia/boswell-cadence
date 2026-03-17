@@ -84,13 +84,13 @@ const playbookSections = [
   {
     href: "/commitment",
     title: "Leadership Commitment",
-    desc: "Strategic alignment sign-off — Value at Stake and GM acknowledgment.",
+    desc: "Strategic alignment sign-off — Value at Stake and General Manager acknowledgment.",
     icon: Handshake,
     num: "10",
   },
   {
     href: "/alignment",
-    title: "GM Alignment Charter",
+    title: "General Manager Alignment Charter",
     desc: "Formal FMX ownership charter with initiative acceptance and dual signatures.",
     icon: ShieldCheck,
     num: "11",

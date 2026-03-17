@@ -27,7 +27,7 @@ const sections = [
   { href: "/training", label: "Training & Channel Strategy" },
   { href: "/reference", label: "Staff Quick Reference" },
   { href: "/commitment", label: "Leadership Commitment" },
-  { href: "/alignment", label: "GM Alignment Charter" },
+  { href: "/alignment", label: "General Manager Alignment Charter" },
   { href: "/visibility", label: "Mandates & Visibility" },
   { href: "/compliance", label: "Compliance & Escalation" },
 ];

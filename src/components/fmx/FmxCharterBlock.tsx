@@ -323,7 +323,7 @@ export default function FmxCharterBlock({
           </div>
           <div>
             <span className="text-[10px] uppercase tracking-[0.15em] text-muted-foreground">
-              Consultant
+              NEXT Consulting
             </span>
             <p className="mt-1 text-sm font-medium text-foreground">
               {charter?.consultantName}
@@ -437,7 +437,7 @@ export default function FmxCharterBlock({
         </div>
         <div>
           <label className="mb-1 block text-[10px] uppercase tracking-[0.15em] text-muted-foreground">
-            Consultant
+            NEXT Consulting
           </label>
           <input
             type="text"

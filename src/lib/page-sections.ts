@@ -73,7 +73,7 @@ export const PAGE_NAMES: Record<string, string> = {
   "/programs": "Programs",
   "/training": "Training",
   "/reference": "Quick Ref",
-  "/alignment": "GM Charter",
+  "/alignment": "General Manager Charter",
   "/visibility": "Visibility",
   "/compliance": "Compliance",
 };

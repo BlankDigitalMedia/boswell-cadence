@@ -24,10 +24,10 @@ import {
 } from "lucide-react";
 
 const alignmentPoints = [
-  "The GM acknowledges the current performance gaps and the need for structured intervention.",
+  "The General Manager acknowledges the current performance gaps and the need for structured intervention.",
   "Priority initiatives are accepted as named ownership items, not general intentions.",
   "Behavioral execution matters as much as verbal agreement, and progress is reviewed against observed evidence.",
-  "The consultant has a direct reporting line to the Dealer Principal through the weekly pulse structure.",
+  "NEXT Consulting has a direct reporting line to the Dealer Principal through the weekly pulse structure.",
 ];
 
 const commitments = [
@@ -62,7 +62,7 @@ function AlignmentPageStatic({
   return (
     <>
       <PageHeader
-        title="GM Alignment Charter"
+        title="General Manager Alignment Charter"
         description="Formalize named ownership, observable leadership behaviors, and documented sign-off for the FMX accountability system."
         accent="red"
       />
@@ -107,7 +107,7 @@ function AlignmentPageInteractive() {
   return (
     <>
       <PageHeader
-        title="GM Alignment Charter"
+        title="General Manager Alignment Charter"
         description="Formalize named ownership, observable leadership behaviors, and documented sign-off for the FMX accountability system."
         accent="red"
       />
@@ -202,7 +202,7 @@ function AlignmentReferenceContent() {
             </span>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
               Complete one charter at the start of each new initiative cycle. The
-              consultant retains a copy, the Dealer Principal retains the signed record,
+              NEXT Consulting retains a copy, the Dealer Principal retains the signed record,
               and the Say/Do Tracker is used to review follow-through weekly.
             </p>
           </Card>
@@ -219,7 +219,7 @@ function AlignmentReferenceContent() {
 
         <Card className="!p-6">
           <div className="mb-4 flex items-center gap-2">
-            <Badge variant="secondary">GM acknowledgment</Badge>
+            <Badge variant="secondary">General Manager acknowledgment</Badge>
             <span className="text-xs uppercase tracking-[0.15em] text-muted-foreground">
               what is being signed
             </span>

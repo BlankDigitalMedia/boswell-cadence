@@ -15,21 +15,21 @@ const mandates = [
   {
     id: "M-01",
     title: "Deal duration tracking",
-    owner: "GM + CRM Admin",
+    owner: "General Manager + CRM Admin",
     behavior:
       "CRM configured with stage timestamps, team trained on logging, and duration reviewed weekly.",
   },
   {
     id: "M-02",
     title: "Daily training cadence",
-    owner: "GM",
+    owner: "General Manager",
     behavior:
       "15–20 minute session held every operating day with attendance logged and content documented.",
   },
   {
     id: "M-03",
     title: "Phone call recording + scoring",
-    owner: "GM + BDC Manager",
+    owner: "General Manager + BDC Manager",
     behavior:
       "Recording active, sales calls captured, and weekly scoring completed with each rep.",
   },
@@ -56,7 +56,7 @@ const pulseAgenda = [
   "02:00–06:00 Mandate log review by current RAG status",
   "06:00–12:00 Say/Do ratio review and evidence check",
   "12:00–16:00 Floor metrics and FMX rubric highlights",
-  "16:00–19:00 Commitments for next week from DP, GM, and consultant",
+  "16:00–19:00 Commitments for next week from DP, General Manager, and NEXT Consulting",
   "19:00–20:00 Read-back recap and distribution plan",
 ];
 
@@ -168,7 +168,7 @@ export default function VisibilityPage() {
                   <li>Training held on time and without interruption</li>
                   <li>Leads handled inside the agreed SLA</li>
                   <li>Appointments and CRM activity logged same-day</li>
-                  <li>GM reinforced rather than diluted the process</li>
+                  <li>General Manager reinforced rather than diluted the process</li>
                   <li>No mandate-contrary instructions were observed</li>
                 </ul>
                 <div className="mt-4 rounded-lg bg-brand-dark px-4 py-4 text-white">
@@ -199,7 +199,7 @@ export default function VisibilityPage() {
               <div className="mb-4 flex items-center gap-2">
                 <Badge variant="secondary">20-minute standing meeting</Badge>
                 <span className="text-xs uppercase tracking-[0.15em] text-muted-foreground">
-                  DP chairs, consultant facilitates
+                  DP chairs, NEXT Consulting facilitates
                 </span>
               </div>
               <div className="grid gap-3 md:grid-cols-2">
