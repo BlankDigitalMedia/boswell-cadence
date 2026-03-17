@@ -1,5 +1,20 @@
 import Link from "next/link";
-import { ArrowRight, Phone, Globe, MapPin, Tag, Mail, Wrench, Star, GraduationCap, BookOpen, Handshake } from "lucide-react";
+import {
+  ArrowRight,
+  Phone,
+  Globe,
+  MapPin,
+  Tag,
+  Mail,
+  Wrench,
+  Star,
+  GraduationCap,
+  BookOpen,
+  Handshake,
+  ShieldCheck,
+  Eye,
+  BriefcaseBusiness,
+} from "lucide-react";
 import CommentSectionIndicator from "@/components/comments/CommentSectionIndicator";
 
 const playbookSections = [
@@ -72,6 +87,27 @@ const playbookSections = [
     desc: "Strategic alignment sign-off — Value at Stake and GM acknowledgment.",
     icon: Handshake,
     num: "10",
+  },
+  {
+    href: "/alignment",
+    title: "GM Alignment Charter",
+    desc: "Formal FMX ownership charter with initiative acceptance and dual signatures.",
+    icon: ShieldCheck,
+    num: "11",
+  },
+  {
+    href: "/visibility",
+    title: "Mandates & Visibility",
+    desc: "Directive tracking, daily visibility reporting, weekly pulse review, and 90-day scorecard.",
+    icon: Eye,
+    num: "12",
+  },
+  {
+    href: "/compliance",
+    title: "Compliance & Escalation",
+    desc: "Say/Do tracking, FMX scoring, resistance logging, and DP escalation brief.",
+    icon: BriefcaseBusiness,
+    num: "13",
   },
 ];
 

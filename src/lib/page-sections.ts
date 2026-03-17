@@ -41,6 +41,24 @@ export const PAGE_SECTIONS: Record<string, { id: string; label: string }[]> = {
   "/reference": [
     { id: "quick-ref", label: "Quick Reference Card" },
   ],
+  "/alignment": [
+    { id: "charter-overview", label: "Charter Overview" },
+    { id: "ownership-table", label: "Initiative Ownership Table" },
+    { id: "behavioral-commitments", label: "Behavioral Commitments" },
+    { id: "sign-offs", label: "Sign-Offs" },
+  ],
+  "/visibility": [
+    { id: "mandate-log", label: "Initiative Mandate Log" },
+    { id: "daily-visibility", label: "Daily Floor Visibility Report" },
+    { id: "alignment-pulse", label: "Weekly Alignment Pulse" },
+    { id: "scorecard", label: "90-Day Compliance Scorecard" },
+  ],
+  "/compliance": [
+    { id: "say-do-tracker", label: "Weekly Say/Do Tracker" },
+    { id: "behavioral-rubric", label: "FMX Behavioral Scoring Rubric" },
+    { id: "resistance-log", label: "Resistance Pattern Log" },
+    { id: "escalation-brief", label: "DP Direct Escalation Brief" },
+  ],
 };
 
 // Page display names for the panel header
@@ -55,6 +73,9 @@ export const PAGE_NAMES: Record<string, string> = {
   "/programs": "Programs",
   "/training": "Training",
   "/reference": "Quick Ref",
+  "/alignment": "GM Charter",
+  "/visibility": "Visibility",
+  "/compliance": "Compliance",
 };
 
 export function getSectionsForPage(pageId: string) {
