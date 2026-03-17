@@ -1,6 +1,6 @@
 export const PAGE_SECTIONS: Record<string, { id: string; label: string }[]> = {
   "/": [
-    { id: "core-principles", label: "Core Principles" },
+    { id: "core-principles", label: "Internet Lead Follow-Up Snapshot" },
     { id: "playbook-sections", label: "Playbook Sections" },
     { id: "implementation", label: "Implementation Notes" },
   ],

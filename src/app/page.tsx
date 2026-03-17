@@ -179,85 +179,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Core Principles */}
-      <section className="py-14 md:py-20 bg-white">
-        <div className="mx-auto max-w-5xl px-6">
-          <div className="group flex items-center gap-3 mb-10" data-section="core-principles">
-            <div className="h-8 w-1 bg-brand-red flex-shrink-0" />
-            <h2
-              className="text-3xl md:text-4xl font-extrabold uppercase text-foreground tracking-tight"
-              style={{ fontFamily: "var(--font-display)" }}
-            >
-              Core Principles
-            </h2>
-            <CommentSectionIndicator sectionId="core-principles" pageId="/" />
-          </div>
-
-          {/* Strategy callout */}
-          <div className="mb-10 bg-brand-dark text-white px-6 py-5 border-l-4 border-brand-red">
-            <p className="text-sm md:text-base leading-relaxed">
-              We chose an aggressive <span className="text-client-gold font-bold">7-day cadence</span> (3×3 → 2×2 → 1×1) to maximize engagement while the lead is hot.
-              After Day 7, leads transition to newsletter nurture. <span className="text-white/70">All messaging steers toward phone conversations — text is a supplement, not a replacement.</span>
-            </p>
-          </div>
-
-          <div className="grid gap-0 md:grid-cols-3 border border-border">
-            {[
-              {
-                label: "The Rules",
-                accent: "bg-brand-red",
-                items: [
-                  "17+ touches across 7 days",
-                  "Customer responds → automation stops",
-                  "Salesperson takes over manually",
-                  "No messages outside 8 AM – 8 PM",
-                ],
-              },
-              {
-                label: "The Goal",
-                accent: "bg-client-gold",
-                items: [
-                  "Engage leads before they go cold",
-                  "Build value, not just quote price",
-                  "Introduce the Boswell Advantage early",
-                  "Transition gracefully to newsletter",
-                ],
-              },
-              {
-                label: "After Day 7",
-                accent: "bg-client-blue",
-                items: [
-                  "Assign lead stage (Hot / Warm / Nurture)",
-                  "Enter Sam Boswell Newsletter",
-                  "Sends 1st and 15th monthly",
-                  "Tekion allocation: 10K emails/mo",
-                ],
-              },
-            ].map((card) => (
-              <div key={card.label} className="border-r border-border last:border-r-0 p-6">
-                <div className="flex items-center gap-2 mb-4">
-                  <div className={`h-3 w-3 ${card.accent}`} />
-                  <span
-                    className="text-xs font-bold uppercase tracking-[0.15em] text-foreground"
-                    style={{ fontFamily: "var(--font-display)" }}
-                  >
-                    {card.label}
-                  </span>
-                </div>
-                <ul className="space-y-2.5">
-                  {card.items.map((item) => (
-                    <li key={item} className="text-sm text-muted-foreground flex gap-2.5">
-                      <span className="text-brand-red font-bold mt-px flex-shrink-0">→</span>
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Playbook Sections */}
       <section className="py-14 md:py-20 bg-[#f7f7f7]">
         <div className="mx-auto max-w-5xl px-6">
@@ -297,6 +218,85 @@ export default function Home() {
                 </Link>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* Lead Follow-Up Snapshot */}
+      <section className="py-14 md:py-20 bg-white border-t border-border">
+        <div className="mx-auto max-w-5xl px-6">
+          <div className="group flex items-center gap-3 mb-10" data-section="core-principles">
+            <div className="h-8 w-1 bg-brand-red flex-shrink-0" />
+            <h2
+              className="text-3xl md:text-4xl font-extrabold uppercase text-foreground tracking-tight"
+              style={{ fontFamily: "var(--font-display)" }}
+            >
+              Internet Lead Follow-Up Snapshot
+            </h2>
+            <CommentSectionIndicator sectionId="core-principles" pageId="/" />
+          </div>
+
+          <div className="mb-10 bg-brand-dark text-white px-6 py-5 border-l-4 border-brand-red">
+            <p className="text-sm md:text-base leading-relaxed">
+              This section summarizes the <span className="text-client-gold font-bold">internet lead follow-up system</span> inside the broader playbook.
+              The operating cadence is a 7-day sequence (3×3 → 2×2 → 1×1) designed to engage the lead while intent is highest, then hand off to newsletter nurture.{" "}
+              <span className="text-white/70">Phone remains the primary conversion path — text supports the process, but does not replace the call.</span>
+            </p>
+          </div>
+
+          <div className="grid gap-0 md:grid-cols-3 border border-border">
+            {[
+              {
+                label: "Cadence Rules",
+                accent: "bg-brand-red",
+                items: [
+                  "17+ touches across 7 days",
+                  "Customer responds → automation stops",
+                  "Salesperson takes over manually",
+                  "No messages outside 8 AM – 8 PM",
+                ],
+              },
+              {
+                label: "Cadence Intent",
+                accent: "bg-client-gold",
+                items: [
+                  "Engage leads while intent is highest",
+                  "Build value before quoting price",
+                  "Use phone as the primary conversion path",
+                  "Introduce the Boswell Advantage early",
+                ],
+              },
+              {
+                label: "Newsletter Transition",
+                accent: "bg-client-blue",
+                items: [
+                  "Assign lead stage (Hot / Warm / Nurture)",
+                  "Move into the Sam Boswell Newsletter",
+                  "Sends on the 1st and 15th monthly",
+                  "Stay within Tekion allocation limits",
+                ],
+              },
+            ].map((card) => (
+              <div key={card.label} className="border-r border-border last:border-r-0 p-6">
+                <div className="flex items-center gap-2 mb-4">
+                  <div className={`h-3 w-3 ${card.accent}`} />
+                  <span
+                    className="text-xs font-bold uppercase tracking-[0.15em] text-foreground"
+                    style={{ fontFamily: "var(--font-display)" }}
+                  >
+                    {card.label}
+                  </span>
+                </div>
+                <ul className="space-y-2.5">
+                  {card.items.map((item) => (
+                    <li key={item} className="text-sm text-muted-foreground flex gap-2.5">
+                      <span className="text-brand-red font-bold mt-px flex-shrink-0">→</span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
         </div>
       </section>
