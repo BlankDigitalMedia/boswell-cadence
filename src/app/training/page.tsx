@@ -3,22 +3,17 @@ import { Badge } from "@/components/ui/badge";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Separator } from "@/components/ui/separator";
 import { Info, Phone, MessageSquare, AlertTriangle, Calendar, Users } from "lucide-react";
+import PageHeader from "@/components/PageHeader";
 import CommentSectionIndicator from "@/components/comments/CommentSectionIndicator";
 
 export default function TrainingPage() {
   return (
     <>
-      {/* Header */}
-      <section className="border-b border-border py-12 md:py-16">
-        <div className="mx-auto max-w-4xl px-4">
-          <h1 className="text-3xl md:text-4xl font-bold mb-3">
-            Training &amp; Channel Strategy
-          </h1>
-          <p className="text-lg text-muted-foreground max-w-2xl">
-            Training schedule, phone skills development, and guidance on when to call vs. text.
-          </p>
-        </div>
-      </section>
+      <PageHeader
+        title="Training & Channel Strategy"
+        description="Training schedule, phone skills development, and guidance on when to call vs. text."
+        accent="red"
+      />
 
       <section className="py-12 md:py-16">
         <div className="mx-auto max-w-4xl px-4 space-y-8">
@@ -64,7 +59,7 @@ export default function TrainingPage() {
               <div className="flex items-start gap-3">
                 <Users className="h-4 w-4 text-brand-red mt-0.5 shrink-0" />
                 <p className="text-sm text-muted-foreground">
-                  Coordinated by <strong>Josh</strong> and <strong>Sean</strong>. Floor coverage must be
+                  Coordinated by <strong>Josh</strong> and <strong>Shawn</strong>. Floor coverage must be
                   maintained during training rotations &mdash; stagger schedules accordingly.
                 </p>
               </div>

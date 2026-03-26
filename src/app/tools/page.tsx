@@ -3,22 +3,17 @@ import { Badge } from "@/components/ui/badge";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Separator } from "@/components/ui/separator";
 import { Info, Video, TrendingUp, Bell, Clock, AlertTriangle } from "lucide-react";
+import PageHeader from "@/components/PageHeader";
 import CommentSectionIndicator from "@/components/comments/CommentSectionIndicator";
 
 export default function ToolsPage() {
   return (
     <>
-      {/* Header */}
-      <section className="border-b border-border py-12 md:py-16">
-        <div className="mx-auto max-w-4xl px-4">
-          <h1 className="text-3xl md:text-4xl font-bold mb-3">
-            Tools &amp; Integrations
-          </h1>
-          <p className="text-lg text-muted-foreground max-w-2xl">
-            Tekion tools and integrations that support the lead management process.
-          </p>
-        </div>
-      </section>
+      <PageHeader
+        title="Tools & Integrations"
+        description="Tekion tools and integrations that support the lead management process."
+        accent="blue"
+      />
 
       {/* Concierge Tool */}
       <section className="py-12 md:py-16">

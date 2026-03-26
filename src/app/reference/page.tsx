@@ -1,20 +1,25 @@
 "use client";
 
 import QuickReference from "@/components/QuickReference";
+import PageHeader from "@/components/PageHeader";
 import CommentSectionIndicator from "@/components/comments/CommentSectionIndicator";
 import { Printer } from "lucide-react";
 
 export default function ReferencePage() {
   return (
-    <section className="py-12 md:py-16">
-      <div className="mx-auto max-w-4xl px-4">
-        <div className="group flex items-center justify-center gap-2 no-print" data-section="quick-ref">
-          <h2 className="text-2xl font-bold text-foreground mb-2 text-center">Staff Quick Reference</h2>
+    <>
+      <div className="no-print">
+        <PageHeader
+          title="Staff Quick Reference"
+          description="Print or save as PDF — laminate one for each salesperson."
+          accent="gold"
+        />
+      </div>
+      <section className="py-12 md:py-16 bg-white">
+      <div className="mx-auto max-w-5xl px-6">
+        <div className="group flex items-center gap-2 mb-6 no-print" data-section="quick-ref">
           <CommentSectionIndicator sectionId="quick-ref" pageId="/reference" />
         </div>
-        <p className="text-muted-foreground mb-6 text-center no-print">
-          Print or save as PDF — laminate one for each salesperson.
-        </p>
         <div className="flex justify-center mb-6 no-print">
           <button
             onClick={() => window.print()}
@@ -27,5 +32,6 @@ export default function ReferencePage() {
         <QuickReference />
       </div>
     </section>
+    </>
   );
 }

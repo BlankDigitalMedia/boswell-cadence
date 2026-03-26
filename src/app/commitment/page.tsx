@@ -113,42 +113,37 @@ function CommitmentPageInner() {
 
   return (
     <>
-      {/* Hero Header — matches app pattern */}
-      <section className="relative py-20 md:py-28 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-gray-50 via-white to-gray-50" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(230,57,70,0.07),_transparent_60%)]" />
-        <div className="relative mx-auto max-w-4xl px-4 text-center">
-          <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 rounded-full border border-border bg-muted">
-            <span className="text-sm text-muted-foreground">Prepared by</span>
-            <span className="text-sm font-bold text-foreground">
-              NE<span className="text-brand-red">X</span>T Consulting
+      {/* Hero Header */}
+      <div className="bg-brand-dark border-b border-white/10 no-print">
+        <div className="mx-auto max-w-5xl px-6 py-10 md:py-14">
+          <div className="flex items-center gap-3 mb-4">
+            <div className="h-px w-6 bg-brand-red" />
+            <span className="text-xs font-semibold tracking-[0.2em] uppercase text-white/40">
+              Sam Boswell Automotive Group
             </span>
           </div>
-          <h1 className="text-4xl md:text-5xl font-bold mb-4 text-foreground">
-            Leadership Commitment
+          <h1
+            className="text-4xl md:text-6xl font-extrabold uppercase leading-tight text-white tracking-tight"
+            style={{ fontFamily: "var(--font-display)" }}
+          >
+            Leadership<br />Commitment
           </h1>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-2">
+          <p className="text-white/50 mt-3 max-w-xl text-base">
             Strategic Alignment &amp; GM Sign-Off
           </p>
-          <p className="text-base text-muted-foreground max-w-xl mx-auto">
-            Sam Boswell Automotive Group — March 2026
-          </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <Badge variant="secondary" className="text-sm px-4 py-1.5">Value at Stake</Badge>
-            <Badge variant="secondary" className="text-sm px-4 py-1.5">5 Strategic Imperatives</Badge>
-            <Badge variant="secondary" className="text-sm px-4 py-1.5">GM Acknowledgment</Badge>
+          <div className="mt-4 flex flex-wrap gap-3">
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() => window.print()}
+              className="no-print bg-transparent border-white/20 text-white/60 hover:bg-white/5 hover:text-white"
+            >
+              <Printer className="h-4 w-4 mr-2" />
+              Print / Save PDF
+            </Button>
           </div>
-          <Button
-            variant="outline"
-            size="sm"
-            onClick={() => window.print()}
-            className="mt-6 no-print bg-transparent border-border text-muted-foreground hover:bg-muted hover:text-foreground"
-          >
-            <Printer className="h-4 w-4 mr-2" />
-            Print / Save PDF
-          </Button>
         </div>
-      </section>
+      </div>
 
       {/* Opening Statement */}
       <section className="py-12 md:py-16">

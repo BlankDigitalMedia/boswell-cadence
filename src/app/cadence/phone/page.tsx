@@ -6,19 +6,19 @@ import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Separator } from "@/components/ui/separator";
 import { Phone, MessageSquare, AlertTriangle, Info } from "lucide-react";
 import EditablePhoneCadence from "@/components/EditablePhoneCadence";
+import PageHeader from "@/components/PageHeader";
 import CommentSectionIndicator from "@/components/comments/CommentSectionIndicator";
 
 export default function PhoneLeadPage() {
   return (
-    <section className="py-12 md:py-16">
-      <div className="mx-auto max-w-4xl px-4">
-        <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-3">
-          Phone Lead Cadence
-        </h1>
-        <p className="text-muted-foreground mb-8 max-w-2xl">
-          Phone leads have higher intent — they called because they&apos;re ready. The
-          follow-up cadence is faster and more phone-centric.
-        </p>
+    <>
+      <PageHeader
+        title="Phone Lead Cadence"
+        description="Phone leads have higher intent — they called because they're ready. The follow-up cadence is faster and more phone-centric."
+        accent="red"
+      />
+    <section className="py-12 md:py-16 bg-white">
+      <div className="mx-auto max-w-5xl px-6">
 
         {/* Implementation warning */}
         <Alert className="mb-8 border-brand-red">
@@ -141,5 +141,6 @@ export default function PhoneLeadPage() {
         </div>
       </div>
     </section>
+    </>
   );
 }

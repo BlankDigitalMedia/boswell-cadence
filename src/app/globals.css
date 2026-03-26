@@ -54,7 +54,8 @@
   --color-brand-slate: var(--brand-slate);
   --color-client-blue: var(--client-blue);
   --color-client-gold: var(--client-gold);
-  --font-sans: var(--font-sans);
+  --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-display);
   --font-mono: var(--font-geist-mono);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
